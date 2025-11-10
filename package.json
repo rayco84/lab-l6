@@ -1,0 +1,15 @@
+{
+  "name": "lab-l1",
+  "version": "1.0.0",
+  "description": "Lab L-6: Implementing Identity Resolution (using LARS)",
+  "main": "index.js",
+  "scripts": {
+    "lars": "lars",
+    "lars:config": "lars config",
+    "start": "lars start",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@bsv/lars": "^1.5.0"
+  }
+}
